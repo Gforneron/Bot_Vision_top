@@ -1,0 +1,9 @@
+ cosos de prueba
+pj1 661, 2388
+pj2 1029, 2273
+pj3 696, 2452
+
+Faschia Violeta
+pj1 530, 2565
+pj2 291, 2450
+pj3 81, 2365
